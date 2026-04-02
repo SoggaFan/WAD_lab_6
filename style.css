@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f2f4f8;
+    color: #111;
+}
+
+body.mode-print {
+    background: #fff;
+    color: #000;
+}
+
+.page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 18px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    background: #2b6cb0;
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+body.mode-print .header {
+    background: #fff;
+    color: #000;
+    box-shadow: none;
+    border: 1px solid #ccc;
+}
+
+.header h1 {
+    margin: 0 0 4px 0;
+    font-size: 1.15rem;
+}
+
+.header p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.95;
+}
+
+.mode-badge {
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+body.mode-print .mode-badge {
+    background: #f2f2f2;
+}
+
+.panel {
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+body.mode-print .panel {
+    box-shadow: none;
+    border: 1px solid #ccc;
+}
+
+.section {
+    margin-bottom: 16px;
+    padding: 14px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    background: #fbfcfe;
+}
+
+body.mode-print .section {
+    background: #fff;
+    border-color: #d0d0d0;
+}
+
+.section-title {
+    margin: 0 0 12px 0;
+    font-size: 1rem;
+    color: #2b6cb0;
+}
+
+body.mode-print .section-title {
+    color: #000;
+}
+
+.form-table,
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td,
+.report-table td {
+    padding: 6px 8px;
+    vertical-align: top;
+}
+
+.form-table td.label {
+    width: 235px;
+    text-align: left;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+.form-table td.field {
+    text-align: left;
+}
+
+.form-table input[type="text"],
+.form-table select,
+.form-table textarea {
+    width: 360px;
+    max-width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #b7c4d4;
+    border-radius: 8px;
+    background: #fff;
+    color: #111;
+    outline: none;
+}
+
+.form-table textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.form-table input[type="text"]:focus,
+.form-table select:focus,
+.form-table textarea:focus {
+    border-color: #2b6cb0;
+    box-shadow: 0 0 0 3px rgba(43, 108, 176, 0.12);
+}
+
+.form-table .check-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: normal;
+}
+
+.form-table input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.submit-link,
+.repeat-link {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid #2b6cb0;
+    background: #2b6cb0;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.06s ease, box-shadow 0.06s ease, background 0.2s ease;
+}
+
+.submit-link:hover,
+.repeat-link:hover {
+    background: #245993;
+    box-shadow: 0 6px 16px rgba(43, 108, 176, 0.2);
+}
+
+.submit-link:active,
+.repeat-link:active {
+    transform: translateY(1px);
+}
+
+.report-table {
+    margin-top: 6px;
+}
+
+.report-table td:first-child {
+    width: 280px;
+    font-weight: 700;
+    color: #2b6cb0;
+}
+
+body.mode-print .report-table td:first-child {
+    color: #000;
+}
+
+.report-box {
+    margin-top: 10px;
+    padding: 12px 14px;
+    border-left: 4px solid #2b6cb0;
+    background: #f7fbff;
+    border-radius: 8px;
+}
+
+body.mode-print .report-box {
+    background: #fff;
+    border-left-color: #000;
+}
+
+.ok {
+    color: #137333;
+    font-weight: 700;
+}
+
+.bad {
+    color: #b00020;
+    font-weight: 700;
+}
+
+.mail-note {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #eef8ef;
+    border: 1px solid #b9e0bc;
+    color: #1e5f28;
+}
+
+.footer {
+    margin-top: 14px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background: #e9eef5;
+    color: #333;
+    line-height: 1.45;
+}
+
+body.mode-print .footer {
+    background: #fff;
+    border: 1px solid #ccc;
+}
+
+.small-note {
+    margin: 10px 0 0 0;
+    color: #666;
+    font-size: 0.92rem;
+}
+
+body.mode-print .small-note {
+    color: #444;
+}
+
+@media print {
+    .submit-link,
+    .repeat-link {
+        display: none !important;
+    }
+}
